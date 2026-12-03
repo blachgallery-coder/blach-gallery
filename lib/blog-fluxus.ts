@@ -359,7 +359,15 @@ export const fluxusArticles: BilingualArticle[] = [
         paragraphs: [
           "L'histoire a d'abord circulé sur la page Facebook du Cabribus, puis France 3 Centre-Val de Loire l'a racontée le 27 février 2023 sous le titre « INSOLITE. Un graffiti \"invisible\" pour que ses chèvres puissent garder leur bus », en se demandant s'il s'agissait d'une première mondiale. Le lendemain, 28 février 2023, l'émission « C à vous la suite » sur France 5 en a parlé en direct, avec Julien Courbet et Jean-Albert Lièvre sur le plateau, dans une séquence sur la cause animale.",
           "Le bus a ensuite fait le tour des réseaux, jusqu'au Portugal, où il est devenu « o autocarro das cabras ». Pas mal pour une œuvre que personne n'a jamais vue."
-        ]
+        ],
+        video: {
+          src: "/videos/blog/Video.C-a-vous-la-suite.Graffiti-invisible.2023.mp4",
+          poster: "/videos/blog/Poster.C-a-vous-la-suite.Graffiti-invisible.2023.webp",
+          width: 1280,
+          height: 720,
+          title: "Le Graffiti invisible dans « C à vous la suite » (France 5, 28 février 2023)",
+          caption: "Extrait : le Graffiti invisible sur bus à chèvres évoqué dans « C à vous la suite », France 5, 28 février 2023."
+        }
       },
       {
         heading: "Alors, ai-je sauvé une chèvre ?",
@@ -454,7 +462,15 @@ export const fluxusArticles: BilingualArticle[] = [
           paragraphs: [
             "The story first spread on Le Cabribus Facebook page, then France 3 Centre-Val de Loire covered it on 27 February 2023 under the headline “UNUSUAL. An ‘invisible’ graffiti so her goats can keep their bus”, wondering whether it was a world first. The next day, 28 February 2023, France 5's live show “C à vous la suite” talked about it, with Julien Courbet and Jean-Albert Lièvre on set, in a segment about animal welfare.",
             "The bus then travelled across social media all the way to Portugal, where it became “o autocarro das cabras”. Not bad for an artwork nobody has ever seen."
-          ]
+          ],
+          video: {
+            src: "/videos/blog/Video.C-a-vous-la-suite.Graffiti-invisible.2023.mp4",
+            poster: "/videos/blog/Poster.C-a-vous-la-suite.Graffiti-invisible.2023.webp",
+            width: 1280,
+            height: 720,
+            title: "The Invisible Graffiti on “C à vous la suite” (France 5, 28 February 2023)",
+            caption: "Clip: the Invisible Graffiti on a goat bus discussed on “C à vous la suite”, France 5, 28 February 2023."
+          }
         },
         {
           heading: "So, did I save a goat?",

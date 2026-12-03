@@ -64,13 +64,27 @@ export function BlogArticleView({ article, lang = "fr", altHref }: { article: Bl
           {section.video && (
             <figure className="blog-video">
               <div className="blog-video-frame">
-                <iframe
-                  src={`https://www.youtube-nocookie.com/embed/${section.video.youtubeId}`}
-                  title={section.video.title}
-                  loading="lazy"
-                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
+                {"youtubeId" in section.video ? (
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${section.video.youtubeId}`}
+                    title={section.video.title}
+                    loading="lazy"
+                    allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                ) : (
+                  <video
+                    controls
+                    playsInline
+                    preload="metadata"
+                    poster={section.video.poster}
+                    width={section.video.width}
+                    height={section.video.height}
+                    title={section.video.title}
+                  >
+                    <source src={section.video.src} type="video/mp4" />
+                  </video>
+                )}
               </div>
               {section.video.caption && <figcaption className="muted">{section.video.caption}</figcaption>}
             </figure>

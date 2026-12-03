@@ -2,7 +2,9 @@
 // Règle : uniquement des faits vérifiables (prix = catalogue Shopify relevé le 29/10/2026, délais = boutique).
 
 export type ArticleImage = { src: string; alt: string; caption?: string; width: number; height: number };
-export type ArticleVideo = { youtubeId: string; title: string; caption?: string };
+export type ArticleVideo =
+  | { youtubeId: string; title: string; caption?: string }
+  | { src: string; poster: string; width: number; height: number; title: string; caption?: string };
 export type ArticleSection = {
   heading: string;
   paragraphs: string[];

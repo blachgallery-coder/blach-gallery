@@ -1794,7 +1794,8 @@ body > .skiptranslate {
   width: 100%;
   aspect-ratio: 16 / 9;
 }
-.blog-video-frame iframe {
+.blog-video-frame iframe,
+.blog-video-frame video {
   position: absolute;
   inset: 0;
   width: 100%;
