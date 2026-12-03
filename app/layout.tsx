@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
+import { ConsentDefault } from "@/components/consent-default";
+import { CookieConsent } from "@/components/cookie-consent";
 import { GoogleTranslateProvider } from "@/components/google-translate-provider";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -41,6 +43,9 @@ export const metadata: Metadata = {
   }
 };
 
+// ID de mesure GA4 (Vercel → Settings → Environment Variables)
+const gaId = process.env.NEXT_PUBLIC_GA_ID;
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr">
@@ -50,6 +55,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main>{children}</main>
         <SiteFooter />
         <Analytics />
+        {gaId ? <ConsentDefault /> : null}
+        {gaId ? <CookieConsent gaId={gaId} /> : null}
       </body>
     </html>
   );

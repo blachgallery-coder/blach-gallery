@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CookieSettingsLink } from "@/components/cookie-settings-link";
 import { CATAWIKI_URL, CONTACT_EMAIL, FRESQUES_URL, GALLERY_ADDRESS, SHOP_URL } from "@/lib/gallery";
 
 export function SiteFooter() {
@@ -33,6 +34,7 @@ export function SiteFooter() {
       <div className="container footer-bottom">
         <p>© {new Date().getFullYear()} BLACH GALLERY</p>
         <Link href="/newsletter">Newsletter &amp; données personnelles</Link>
+        {process.env.NEXT_PUBLIC_GA_ID ? <CookieSettingsLink /> : null}
       </div>
     </footer>
   );
