@@ -604,7 +604,7 @@ export const fluxusArticles: BilingualArticle[] = [
         heading: "Merci Alexandre (et lisez Dessert Report)",
         paragraphs: [
           "Alexandre Lesnikov est rédacteur en chef du magazine russe Dessert Report, et aussi collectionneur : la sérigraphie « Vénus de Blachicelli » est sa pièce préférée de sa collection. Il m'a offert quatre pages, de la page 32 à la page 35, rubrique « Персона ». Quatre pages pour un artiste qui a la phobie du pinceau, c'est beaucoup d'encre.",
-          "Merci à lui pour cet entretien exclusif. Si vous lisez le russe, ou si vous aimez simplement voir votre nom en cyrillique, Dessert Report mérite le détour."
+          "Merci à lui pour cet entretien exclusif. Si vous lisez le russe, ou si vous aimez simplement voir votre nom en cyrillique, Dessert Report mérite le détour : suivez-le sur Instagram, @dessert.russia."
         ]
       }
     ],
@@ -625,7 +625,8 @@ export const fluxusArticles: BilingualArticle[] = [
     links: [
       { href: "/artistes/blach", label: "Page artiste BLACH®" },
       { href: `${SHOP}/collections/originaux-blach`, label: "Originaux BLACH® sur le shop", external: true },
-      { href: "/blog/blach-fluxus-moderne", label: "BLACH® : le Fluxus moderne qui casse les codes" }
+      { href: "/blog/blach-fluxus-moderne", label: "BLACH® : le Fluxus moderne qui casse les codes" },
+      { href: "https://www.instagram.com/dessert.russia/", label: "Dessert Report sur Instagram (@dessert.russia)", external: true }
     ],
     en: {
       title: "Moscow interviewed me: brush phobia, Venus in sneakers and 30 copies max",
@@ -721,7 +722,7 @@ export const fluxusArticles: BilingualArticle[] = [
           heading: "Thank you Alexander (and read Dessert Report)",
           paragraphs: [
             "Alexander Lesnikov is editor-in-chief of the Russian magazine Dessert Report, and a collector too: the “Venus of Blachicelli” screen print is his favourite piece in his collection. He gave me four pages, 32 to 35, in the “Персона” section. Four pages for an artist with brush phobia is a lot of ink.",
-            "Thanks to him for this exclusive interview. If you read Russian, or simply enjoy seeing your name in Cyrillic, Dessert Report is well worth a look."
+            "Thanks to him for this exclusive interview. If you read Russian, or simply enjoy seeing your name in Cyrillic, Dessert Report is well worth a look: follow it on Instagram, @dessert.russia."
           ]
         }
       ],
@@ -742,7 +743,8 @@ export const fluxusArticles: BilingualArticle[] = [
       links: [
         { href: "/en/artists/blach", label: "BLACH® artist page" },
         { href: `${SHOP}/en/collections/originaux-blach`, label: "BLACH® originals in the shop", external: true },
-        { href: "/en", label: "BLACH GALLERY — English home" }
+        { href: "/en", label: "BLACH GALLERY — English home" },
+        { href: "https://www.instagram.com/dessert.russia/", label: "Dessert Report on Instagram (@dessert.russia)", external: true }
       ]
     }
   }
