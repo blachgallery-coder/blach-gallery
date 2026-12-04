@@ -510,7 +510,7 @@ export const fluxusArticles: BilingualArticle[] = [
   {
     slug: "interview-moscou-dessert-report-blach",
     publishedAt: "2026-11-25",
-    updatedAt: "2026-11-25",
+    updatedAt: "2026-12-04",
     title: "Moscou m'a interviewé : phobie du pinceau, Vénus en baskets et 30 exemplaires maximum",
     description:
       "BLACH® (Maxime Blachère) interviewé par Alexandre Lesnikov, rédacteur en chef du magazine russe Dessert Report : Fluxus, Vandal Is Color, Vénus de Blachicelli et projets 2026.",
@@ -519,6 +519,13 @@ export const fluxusArticles: BilingualArticle[] = [
     sections: [
       {
         heading: "Maxime, du latin Maximus : « le plus grand » (rien que ça)",
+        image: {
+          src: "/images/blog/Presse.Dessert-Report-p1.Interview-Moscou.2026.webp",
+          alt: "Page 32 du magazine russe Dessert Report : interview de Maxime Blachère (BLACH®), artiste Fluxus, par Alexandre Lesnikov",
+          caption: "Dessert Report, p. 32 : « Максим Блашер, célèbre artiste français dans l'esprit Fluxus ». Oui, en cyrillique, ça claque.",
+          width: 1147,
+          height: 1600
+        },
         paragraphs: [
           "Première question : savais-je que Maxime existe aussi en russe, comme Maxime Gorki ? Oui. Mais comme artiste, on me connaît surtout sous la signature BLACH®. Dans l'art, on reconnaît souvent un artiste à sa signature plus qu'à son prénom.",
           "Maximus veut dire « le plus grand » en latin. Pour un artiste, c'est assez drôle : il faut parfois un ego énorme pour oser créer, exposer, vendre et défendre son univers. Chez moi, cet ego cohabite avec le doute, l'autodérision et un solide complexe d'infériorité. C'est peut-être ce mélange bizarre qui fait l'artiste."
@@ -533,6 +540,13 @@ export const fluxusArticles: BilingualArticle[] = [
       },
       {
         heading: "La Vénus de Blachicelli : Botticelli avec un smartphone",
+        image: {
+          src: "/images/blog/Presse.Dessert-Report-p2.Interview-Moscou.2026.webp",
+          alt: "Page 33 de Dessert Report : la Vénus de Blachicelli de BLACH®, série Vandal Is Color",
+          caption: "Dessert Report, p. 33 : les trois fragments de la « Vénus de Blachicelli », version cyrillique.",
+          width: 1101,
+          height: 1600
+        },
         paragraphs: [
           "Alexandre possède la sérigraphie « Vénus de Blachicelli ». L'idée vient de ma série Vandal Is Color, où je revisite, transforme et « vandalise » visuellement des images existantes : photographies, architectures, icônes populaires, chefs-d'œuvre de l'histoire de l'art.",
           "Botticelli a créé une Vénus nue, audacieuse pour son époque. Je lui ai ajouté un collier clouté, un smartphone et une casquette à ses voisins. Certains y voient encore une provocation. Pour moi, c'est précisément le rôle de l'art : poser des questions, transmettre, parfois provoquer, mais toujours défendre la liberté, la culture et l'histoire."
@@ -546,6 +560,13 @@ export const fluxusArticles: BilingualArticle[] = [
       },
       {
         heading: "Des villes repeintes au marqueur",
+        image: {
+          src: "/images/blog/Presse.Dessert-Report-p3.Interview-Moscou.2026.webp",
+          alt: "Page 34 de Dessert Report : BLACH® dans son atelier de la BLACH GALLERY à Dardilly, au marqueur sur une ville grand format",
+          caption: "Dessert Report, p. 34 : l'atelier de Dardilly, pieds sur la table et marqueurs en l'air. Méthode de travail très sérieuse.",
+          width: 1232,
+          height: 1600
+        },
         paragraphs: [
           "Tout est parti presque par instinct : j'ai imprimé la photo d'une ville et je l'ai recouverte de graffitis, de signes, de couleurs et de personnages. Le public a réagi tout de suite. Depuis, Paris, Lyon, New York, Dubaï, Hong Kong, Berlin, Amsterdam, Genève, Annecy, Bruxelles, Sète et le Mont-Saint-Michel y sont passés.",
           "Chaque ville devient un portrait vivant : son architecture, mais aussi ses artistes, ses sportifs, ses savants, ses monuments et ses symboles populaires. Prochaines cibles : Moscou, et de grands formats autour de New York."
@@ -560,6 +581,13 @@ export const fluxusArticles: BilingualArticle[] = [
       },
       {
         heading: "30 exemplaires, pas un de plus",
+        image: {
+          src: "/images/blog/Presse.Dessert-Report-p4.Interview-Moscou.2026.webp",
+          alt: "Page 35 de Dessert Report : tour Eiffel graffée par BLACH® et interview sur les éditions limitées à 30 exemplaires",
+          caption: "Dessert Report, p. 35 : Paris vandalisée au marqueur, et la règle des 30 exemplaires expliquée aux lecteurs russes.",
+          width: 1209,
+          height: 1600
+        },
         paragraphs: [
           "Mes éditions ne sont pas de simples reproductions décoratives. Elles sont signées, numérotées, limitées à 30 exemplaires maximum et accompagnées d'un certificat d'authenticité. En France, cette limite de 30 exemplaires signés et numérotés compte aussi sur le plan juridique et fiscal : elle distingue l'œuvre d'artiste de la reproduction industrielle.",
           "Quand une série marche très bien et que les 30 exemplaires sont partis, je peux créer une nouvelle version, mais elle doit être différente. C'est arrivé avec Octopus : une version 2, puis une version retournée."
@@ -570,6 +598,13 @@ export const fluxusArticles: BilingualArticle[] = [
         paragraphs: [
           "Une collaboration avec Art Generation Paris, galerie du Marais, autour de ma série Vintage Posters : les grandes villes européennes revues façon vieilles affiches touristiques, puis vandalisées à la main. Une exposition à Singapour avec la galerie Artaflo, qui développe déjà mon travail à Hong Kong et Singapour. Et BLACH GALLERY à Dardilly, près de Lyon, comme laboratoire vivant : expositions, rencontres, artistes invités, musique, performances.",
           "Le but ne change pas : faire circuler l'art, mélanger les cultures et ajouter de la couleur au monde, avec sérieux, humour et liberté."
+        ]
+      },
+      {
+        heading: "Merci Alexandre (et lisez Dessert Report)",
+        paragraphs: [
+          "Alexandre Lesnikov est rédacteur en chef du magazine russe Dessert Report, et aussi collectionneur : la sérigraphie « Vénus de Blachicelli » est sa pièce préférée de sa collection. Il m'a offert quatre pages, de la page 32 à la page 35, rubrique « Персона ». Quatre pages pour un artiste qui a la phobie du pinceau, c'est beaucoup d'encre.",
+          "Merci à lui pour cet entretien exclusif. Si vous lisez le russe, ou si vous aimez simplement voir votre nom en cyrillique, Dessert Report mérite le détour."
         ]
       }
     ],
@@ -601,6 +636,13 @@ export const fluxusArticles: BilingualArticle[] = [
       sections: [
         {
           heading: "Maxime, from the Latin Maximus: “the greatest” (no pressure)",
+          image: {
+            src: "/images/blog/Presse.Dessert-Report-p1.Interview-Moscou.2026.webp",
+            alt: "Page 32 of Russian magazine Dessert Report: interview of Maxime Blachère (BLACH®), Fluxus artist, by Alexander Lesnikov",
+            caption: "Dessert Report, p. 32: “Максим Блашер, famous French artist in the spirit of Fluxus”. It looks great in Cyrillic.",
+            width: 1147,
+            height: 1600
+          },
           paragraphs: [
             "First question: did I know Maxime also exists in Russian, like Maxim Gorky? Yes. But as an artist I am mostly known by my signature, BLACH®. In art, people often recognise an artist by the signature rather than the first name.",
             "Maximus means “the greatest” in Latin. For an artist that is quite funny: sometimes you need a huge ego to dare to create, exhibit, sell and defend your universe. In my case that ego lives with doubt, self-mockery and a solid inferiority complex. Maybe that strange mix is what makes an artist."
@@ -615,6 +657,13 @@ export const fluxusArticles: BilingualArticle[] = [
         },
         {
           heading: "The Venus of Blachicelli: Botticelli with a smartphone",
+          image: {
+            src: "/images/blog/Presse.Dessert-Report-p2.Interview-Moscou.2026.webp",
+            alt: "Page 33 of Dessert Report: the Venus of Blachicelli by BLACH®, Vandal Is Color series",
+            caption: "Dessert Report, p. 33: the three fragments of the “Venus of Blachicelli”, Cyrillic edition.",
+            width: 1101,
+            height: 1600
+          },
           paragraphs: [
             "Alexander owns the screen print “Venus of Blachicelli”. The idea comes from my Vandal Is Color series, in which I revisit, transform and visually “vandalise” existing images: photographs, architecture, pop icons and masterpieces of art history.",
             "Botticelli painted a naked Venus, bold for her time. I gave her a studded choker, a smartphone, and caps for her neighbours. Some people still see it as provocation. For me that is exactly the role of art: to ask questions, pass on knowledge, sometimes provoke, but always defend freedom, culture and history."
@@ -628,6 +677,13 @@ export const fluxusArticles: BilingualArticle[] = [
         },
         {
           heading: "Cities repainted with markers",
+          image: {
+            src: "/images/blog/Presse.Dessert-Report-p3.Interview-Moscou.2026.webp",
+            alt: "Page 34 of Dessert Report: BLACH® in his BLACH GALLERY studio in Dardilly, working with markers on a large city piece",
+            caption: "Dessert Report, p. 34: the Dardilly studio, feet on the table, markers in the air. A very serious working method.",
+            width: 1232,
+            height: 1600
+          },
           paragraphs: [
             "It started almost by instinct: I printed a photo of a city and covered it with graffiti, signs, colours and characters. The public reacted immediately. Since then Paris, Lyon, New York, Dubai, Hong Kong, Berlin, Amsterdam, Geneva, Annecy, Brussels, Sète and Mont-Saint-Michel have all been through it.",
             "Each city becomes a living portrait: its architecture, but also its artists, athletes, scientists, monuments and popular symbols. Next targets: Moscow, and large formats around New York."
@@ -642,6 +698,13 @@ export const fluxusArticles: BilingualArticle[] = [
         },
         {
           heading: "30 copies, not one more",
+          image: {
+            src: "/images/blog/Presse.Dessert-Report-p4.Interview-Moscou.2026.webp",
+            alt: "Page 35 of Dessert Report: Eiffel Tower graffitied by BLACH® and interview on editions limited to 30 copies",
+            caption: "Dessert Report, p. 35: Paris vandalised with markers, and the 30-copy rule explained to Russian readers.",
+            width: 1209,
+            height: 1600
+          },
           paragraphs: [
             "My editions are not mere decorative reproductions. They are signed, numbered, limited to 30 copies maximum and come with a certificate of authenticity. In France, that limit of 30 signed and numbered copies also matters legally and for tax purposes: it distinguishes an artist's edition from industrial reproduction.",
             "When a series sells out its 30 copies, I can create a new version, but it has to be different. That happened with Octopus: a version 2, then an upside-down version."
@@ -652,6 +715,13 @@ export const fluxusArticles: BilingualArticle[] = [
           paragraphs: [
             "A collaboration with Art Generation Paris, a gallery in the Marais, around my Vintage Posters series: major European cities seen as old travel posters, then vandalised by hand. An exhibition in Singapore with Artaflo gallery, which already represents my work in Hong Kong and Singapore. And BLACH GALLERY in Dardilly, near Lyon, as a living lab: exhibitions, meetings, guest artists, music and performances.",
             "The goal stays the same: keep art moving, mix cultures and add colour to the world, with seriousness, humour and freedom."
+          ]
+        },
+        {
+          heading: "Thank you Alexander (and read Dessert Report)",
+          paragraphs: [
+            "Alexander Lesnikov is editor-in-chief of the Russian magazine Dessert Report, and a collector too: the “Venus of Blachicelli” screen print is his favourite piece in his collection. He gave me four pages, 32 to 35, in the “Персона” section. Four pages for an artist with brush phobia is a lot of ink.",
+            "Thanks to him for this exclusive interview. If you read Russian, or simply enjoy seeing your name in Cyrillic, Dessert Report is well worth a look."
           ]
         }
       ],
