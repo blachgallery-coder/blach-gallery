@@ -184,11 +184,11 @@ export const fluxusArticles: BilingualArticle[] = [
           "Être classé entre Internet et l'homme-fusée, c'est sans doute la plus belle reconnaissance scientifique de ma carrière. Je n'ai jamais rêvé du Nobel. Je n'en ai plus besoin."
         ],
         image: {
-          src: "https://cdn.shopify.com/s/files/1/1020/5193/8687/files/il_fullxfull.5663636710_eb4p.jpg?v=1785508568&width=1200",
-          alt: "Cassoulet en Spray, œuvre pop art de BLACH® (Maxime Blachère)",
-          caption: "Cassoulet en Spray, art by BLACH®. Ne pas secouer avant de regarder.",
-          width: 1200,
-          height: 848
+          src: "/images/blog/Capture.Topito-inventions-voyage-Lune.Cassoulet-en-spray.2026.webp",
+          alt: "Visuel Topito « Ces inventions extraordinaires qui existent depuis notre voyage sur la Lune » avec le Cassoulet en spray de BLACH®",
+          caption: "Le visuel de Topito : voitures automatiques, Internet, combinaisons volantes… et Cassoulet en spray. © Topito",
+          width: 599,
+          height: 597
         }
       },
       {
@@ -196,7 +196,14 @@ export const fluxusArticles: BilingualArticle[] = [
         paragraphs: [
           "C'est une œuvre. Pas une conserve. Je le précise pour les gourmands qui m'écrivent pour savoir si ça passe au micro-ondes : non, ça passe au mur.",
           "Le graffeur vit avec sa bombe à la main. Un jour, je me suis demandé ce qu'il y aurait dedans si elle contenait ce que j'aime vraiment. La réponse était évidente : du cassoulet. Le détournement fait le reste : l'objet le plus « vandale » du street art devient un produit du terroir, avec sa belle étiquette crème et son lettrage à l'ancienne."
-        ]
+        ],
+        image: {
+          src: "https://cdn.shopify.com/s/files/1/1020/5193/8687/files/il_fullxfull.5663636710_eb4p.jpg?v=1785508568&width=1200",
+          alt: "Cassoulet en Spray, œuvre pop art de BLACH® (Maxime Blachère)",
+          caption: "Cassoulet en Spray, art by BLACH®. Ne pas secouer avant de regarder.",
+          width: 1200,
+          height: 848
+        }
       },
       {
         heading: "Pourquoi c'est du Fluxus (et pas juste une blague)",
@@ -246,11 +253,11 @@ export const fluxusArticles: BilingualArticle[] = [
             "Being ranked between the internet and the rocket man is probably the finest scientific recognition of my career. I never dreamed of a Nobel Prize. I no longer need one."
           ],
           image: {
-            src: "https://cdn.shopify.com/s/files/1/1020/5193/8687/files/il_fullxfull.5663636710_eb4p.jpg?v=1785508568&width=1200",
-            alt: "Cassoulet en Spray, pop art artwork by BLACH® (Maxime Blachère)",
-            caption: "Cassoulet en Spray, art by BLACH®. Do not shake before viewing.",
-            width: 1200,
-            height: 848
+            src: "/images/blog/Capture.Topito-inventions-voyage-Lune.Cassoulet-en-spray.2026.webp",
+            alt: "Topito visual “Extraordinary inventions that have existed since our trip to the Moon” featuring BLACH®'s Cassoulet en spray",
+            caption: "Topito's visual: self-driving cars, the internet, flying suits… and spray-can cassoulet. © Topito",
+            width: 599,
+            height: 597
           }
         },
         {
@@ -258,7 +265,14 @@ export const fluxusArticles: BilingualArticle[] = [
           paragraphs: [
             "It is an artwork. Not a tin. I say this for the foodies who write to ask whether it goes in the microwave: no, it goes on the wall.",
             "A graffiti artist lives with a spray can in hand. One day I wondered what would be inside if it held what I really love. The answer was obvious: cassoulet, the slow-cooked bean stew of south-west France. Subversion does the rest: street art's most “vandal” object becomes a regional delicacy, with a cream label and old-fashioned lettering."
-          ]
+          ],
+          image: {
+            src: "https://cdn.shopify.com/s/files/1/1020/5193/8687/files/il_fullxfull.5663636710_eb4p.jpg?v=1785508568&width=1200",
+            alt: "Cassoulet en Spray, pop art artwork by BLACH® (Maxime Blachère)",
+            caption: "Cassoulet en Spray, art by BLACH®. Do not shake before viewing.",
+            width: 1200,
+            height: 848
+          }
         },
         {
           heading: "Why it's Fluxus (and not just a joke)",
