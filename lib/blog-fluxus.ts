@@ -11,13 +11,20 @@ export const fluxusArticles: BilingualArticle[] = [
   {
     slug: "tagueur73-max-le-tagueur-blach-debuts",
     publishedAt: "2026-11-25",
-    updatedAt: "2026-11-25",
+    updatedAt: "2026-12-11",
     title: "De Tagueur73 à BLACH® : tout a commencé avec quinze gamins sans trousse",
     description:
       "Les débuts de Maxime Blachère : surveillant au collège Marlioz d'Aix-les-Bains, BlogStar Skyrock 2009 sous le blaze Tagueur73, puis Max le Tagueur et BLACH®. Trois blazes, une histoire.",
     intro:
-      "Avant BLACH®, avant les galeries de Hong Kong et les certificats d'authenticité, il y avait une salle de permanence, quinze gamins, zéro trousse et beaucoup trop d'énergie. Voici comment Tagueur73 est devenu Max le Tagueur, puis BLACH®. Trois blazes, une même histoire.",
+      "Avant BLACH®, avant les galeries de Hong Kong et les certificats d'authenticité, il y avait une salle de permanence, quinze gamins, zéro trousse et beaucoup trop d'énergie. Voici comment Tagueur73 est devenu Max le Tagueur, puis BLACH®. Trois blazes, une même histoire. Enfin presque : la toute première vente date de 1992, sur une feuille à carreaux.",
     sections: [
+      {
+        heading: "1992, collège Côte Rousse : 20 centimes la feuille à carreaux",
+        paragraphs: [
+          "Où tout a-t-il commencé ? Au collège Côte Rousse, à Chambéry-le-Haut, en 1992. Je vends mes dessins 20 centimes pièce, sur des feuilles à carreaux arrachées au cahier de maths. Pas de certificat d'authenticité, pas de facture, pas de TVA : le marché de l'art dans sa forme la plus pure.",
+          "Merci à Damien, mon premier client, collectionneur visionnaire avant l'heure, et à Claire, qui m'a appris à graffer. Sans eux, pas de Tagueur73, pas de Max le Tagueur, pas de BLACH®. Juste un élève qui dessine dans la marge."
+        ]
+      },
       {
         heading: "Collège Marlioz, Aix-les-Bains : la permanence la plus créative de Savoie",
         paragraphs: [
@@ -58,14 +65,15 @@ export const fluxusArticles: BilingualArticle[] = [
       {
         heading: "2016 : adieu l'Éducation nationale, bonjour la vie d'artiste",
         paragraphs: [
-          "Je quitte l'enseignement pour me consacrer entièrement à mon activité artistique. Pour signer mes tableaux, j'adopte un nouveau pseudonyme : BLACH®. Encore un blaze de plus à mon palmarès.",
+          "Je quitte l'enseignement pour me consacrer entièrement à mon activité artistique. Après seulement neuf ans et demi de carrière : sept CDD, un faux CDI de prof remplaçant précaire, et un projet jugé « pas sérieux » par le rectorat. Six mois de plus et j'atteignais les dix ans, avec la prime qui va avec. Un vrai geste Fluxus : partir juste avant la récompense.",
+          "Pour signer mes tableaux, j'adopte un nouveau pseudonyme : BLACH®. Encore un blaze de plus à mon palmarès. L'artiste « pas sérieux » dépose même sa marque : difficile de faire plus sérieux.",
           "C'est le début de la vie Fluxus de Maxime Blachère, entre street art, détournements, expérimentations, humour et liberté créative. Comme quoi, quinze gamins sans trousse auront fini par changer le cours de ma vie."
         ]
       },
       {
         heading: "Big up",
         paragraphs: [
-          "Big up à tous mes anciens petits morveux du collège Marlioz, à la Tranche, au quartier Lafin, au quartier Marlioz et, évidemment, au boulevard Lepic. Les anciens de Skyrock se souviendront…"
+          "Big up à tous mes anciens petits morveux du collège Marlioz, à la Tranche, au quartier Lafin, au quartier Marlioz et, évidemment, aux Gitans, aux gamins de foyer, au boulevard Lepic, au Secteur S et à Sonnaz West Coast. Les anciens de Skyrock se souviendront…"
         ]
       }
     ],
@@ -80,7 +88,7 @@ export const fluxusArticles: BilingualArticle[] = [
       },
       {
         q: "Où tout a-t-il commencé ?",
-        a: "Au collège Marlioz d'Aix-les-Bains, en Savoie, à la fin des années 2000, lors d'ateliers de dessin et de graffiti organisés en salle de permanence."
+        a: "Au collège Côte Rousse, à Chambéry-le-Haut, en 1992 : Maxime Blachère y vendait ses dessins 20 centimes sur des feuilles à carreaux. Le graffiti est ensuite devenu un projet à la fin des années 2000, au collège Marlioz d'Aix-les-Bains, lors d'ateliers organisés en salle de permanence."
       }
     ],
     links: [
@@ -93,8 +101,15 @@ export const fluxusArticles: BilingualArticle[] = [
       description:
         "Maxime Blachère's beginnings: school supervisor at Collège Marlioz in Aix-les-Bains, Skyrock BlogStar in 2009 as Tagueur73, then Max le Tagueur and BLACH®. Three tags, one story.",
       intro:
-        "Before BLACH®, before the Hong Kong galleries and the certificates of authenticity, there was a study room, fifteen kids, zero pencil cases and far too much energy. This is how Tagueur73 became Max le Tagueur, then BLACH®. Three tags, one story.",
+        "Before BLACH®, before the Hong Kong galleries and the certificates of authenticity, there was a study room, fifteen kids, zero pencil cases and far too much energy. This is how Tagueur73 became Max le Tagueur, then BLACH®. Three tags, one story. Well, almost: the very first sale dates back to 1992, on a sheet of squared paper.",
       sections: [
+        {
+          heading: "1992, Collège Côte Rousse: 20 centimes a sheet of squared paper",
+          paragraphs: [
+            "Where did it all begin? At Collège Côte Rousse, in Chambéry-le-Haut, in 1992. I sell my drawings for 20 centimes each, on squared paper torn out of my maths exercise book. No certificate of authenticity, no invoice, no VAT: the art market in its purest form.",
+            "Thanks to Damien, my first client and a visionary collector ahead of his time, and to Claire, who taught me how to do graffiti. Without them, no Tagueur73, no Max le Tagueur, no BLACH®. Just a pupil drawing in the margin."
+          ]
+        },
         {
           heading: "Collège Marlioz, Aix-les-Bains: the most creative study room in Savoie",
           paragraphs: [
@@ -135,14 +150,15 @@ export const fluxusArticles: BilingualArticle[] = [
         {
           heading: "2016: goodbye national education, hello artist's life",
           paragraphs: [
-            "I leave teaching to devote myself entirely to art. To sign my paintings I adopt a new name: BLACH®. One more tag for the collection.",
+            "I leave teaching to devote myself entirely to art. After only nine and a half years: seven fixed-term contracts, one fake permanent contract as an insecure supply teacher, and a project the education authority deemed “not serious”. Six more months and I would have reached ten years, bonus included. A true Fluxus gesture: leaving just before the reward.",
+            "To sign my paintings I adopt a new name: BLACH®. One more tag for the collection. The “not serious” artist even registers it as a trademark: hard to get more serious than that.",
             "It is the start of Maxime Blachère's Fluxus life, between street art, subversion, experiments, humour and creative freedom. Who knew fifteen kids without pencil cases would end up changing the course of my life?"
           ]
         },
         {
           heading: "Big up",
           paragraphs: [
-            "Big up to all my former little rascals from Collège Marlioz, to la Tranche, the Lafin and Marlioz neighbourhoods and, of course, boulevard Lepic. Old-school Skyrock fans will remember…"
+            "Big up to all my former little rascals from Collège Marlioz, to la Tranche, the Lafin and Marlioz neighbourhoods and, of course, to the Gitans, the kids from the children's homes, boulevard Lepic, Secteur S and Sonnaz West Coast. Old-school Skyrock fans will remember…"
           ]
         }
       ],
@@ -157,7 +173,7 @@ export const fluxusArticles: BilingualArticle[] = [
         },
         {
           q: "Where did it all begin?",
-          a: "At Collège Marlioz in Aix-les-Bains, Savoie, France, in the late 2000s, during drawing and graffiti workshops held in the school study room."
+          a: "At Collège Côte Rousse in Chambéry-le-Haut, Savoie, France, in 1992, where Maxime Blachère sold his drawings for 20 centimes on squared paper. Graffiti became a real project in the late 2000s at Collège Marlioz in Aix-les-Bains, during workshops held in the school study room."
         }
       ],
       links: [
