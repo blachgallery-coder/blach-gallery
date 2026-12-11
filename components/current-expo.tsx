@@ -27,6 +27,13 @@ export const currentExpo = {
     width: 1024,
     height: 1536
   },
+  // 11/12/2026 : visuel de l'accueil remplacé par la voiture taguée (consigne Maxime). /expositions garde l'affiche.
+  homeVisual: {
+    src: "/images/expo-street-art/voiture-taguee-graffiti-expo-art-blach-gallery-dardilly-2026.webp",
+    alt: "Voiture taguée et graffée EXPO ART par BLACH® (Max Le Tagueur) pour annoncer l'Expo Fluxus — vernissage 14 novembre 2026, BLACH GALLERY, 11 place de l'Église, Dardilly",
+    width: 1080,
+    height: 1920
+  },
   headliners: ["Brunograffer", "BLACH®", "LA CAROTTE", "BENNY THE KID (BTK)", "ArtUp"],
   guests: [
     "SOCRATE",
@@ -61,7 +68,10 @@ export const currentExpoJsonLd = {
   eventStatus: "https://schema.org/EventScheduled",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   isAccessibleForFree: true,
-  image: `https://www.blachgallery.com${currentExpo.poster.src}`,
+  image: [
+    `https://www.blachgallery.com${currentExpo.poster.src}`,
+    `https://www.blachgallery.com${currentExpo.homeVisual.src}`
+  ],
   url: "https://www.blachgallery.com/expositions",
   location: {
     "@type": "ArtGallery",
@@ -95,12 +105,13 @@ type CurrentExpoProps = {
 
 export function CurrentExpo({ headingId, tone = "light", priority = false }: CurrentExpoProps) {
   const onHome = tone === "dark";
+  const visual = onHome ? currentExpo.homeVisual : currentExpo.poster;
   const poster = (
     <Image
-      src={currentExpo.poster.src}
-      alt={currentExpo.poster.alt}
-      width={currentExpo.poster.width}
-      height={currentExpo.poster.height}
+      src={visual.src}
+      alt={visual.alt}
+      width={visual.width}
+      height={visual.height}
       sizes="(max-width: 860px) 100vw, 46vw"
       priority={priority}
     />
